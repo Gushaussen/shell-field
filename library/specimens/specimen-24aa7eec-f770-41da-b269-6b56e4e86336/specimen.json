@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "specimen-24aa7eec-f770-41da-b269-6b56e4e86336",
+  "name": "PO001",
+  "species": "Magallana gigas",
+  "location": "",
+  "notes": "",
+  "lengthMm": 100,
+  "pointCount": 300512,
+  "createdAt": "2026-11-22T12:48:55.919Z",
+  "approximateGeometry": true,
+  "archive": {
+    "encoding": "gzip-json",
+    "sha256": "05702ac4bac70d2eb4400dbe8b208d4c939a74427f89448957df59c66fb1268a",
+    "bytes": 7135407,
+    "parts": [
+      {
+        "path": "archive-000.bin",
+        "sha": "c4408e583bce08eae315213296643b0148ef46b4",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-001.bin",
+        "sha": "658cf2183d53f94bebc602620fc02b917019cc58",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-002.bin",
+        "sha": "eb860f0cee2b4d57fe116508a038471f97ca73a1",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-003.bin",
+        "sha": "d053ad062a23d304483ffb8f4a121b696260fcb6",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-004.bin",
+        "sha": "f57cce702100641947d2bd192afb80b77e24d489",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-005.bin",
+        "sha": "5a26e00853a4f088764e160ba1d0fd050e50972e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-006.bin",
+        "sha": "47a842a39c44849cd8a87a2f3f2d88753c4694fa",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-007.bin",
+        "sha": "f8fb2ec147cd543fca3b2b5ef2aac7d673076721",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-008.bin",
+        "sha": "5c7cf3bb7ef71873a2f5f841329fbeef7da5284b",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-009.bin",
+        "sha": "a0542496f1306cef4a06a47f0a734d43ae609b07",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-010.bin",
+        "sha": "f907767f05998439f897e57f1d90f6a6278fc06c",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-011.bin",
+        "sha": "5d7c889847037f681a5ab49e7afa5e5aa211a094",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-012.bin",
+        "sha": "80a32555f9c65c56b51fd6dd040adbfb9718fa6d",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-013.bin",
+        "sha": "decf14798524ee37dc3d4df0e02ac54da5784374",
+        "bytes": 319663
+      }
+    ]
+  }
+}
