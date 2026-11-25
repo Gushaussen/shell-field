@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "specimen-5260d197-7276-407a-827b-45cbf77180cf",
+  "name": "BM003",
+  "species": "Mytilus edulis",
+  "location": "",
+  "notes": "",
+  "lengthMm": 41,
+  "pointCount": 300512,
+  "createdAt": "2026-11-25T08:42:59.813Z",
+  "approximateGeometry": true,
+  "archive": {
+    "encoding": "gzip-json",
+    "sha256": "1aa605020b2887d011508b40f4a5c200bba6b48d4d6174352645dc029119b99f",
+    "bytes": 6919932,
+    "parts": [
+      {
+        "path": "archive-000.bin",
+        "sha": "d11bfc765f8d6fc33c58db7cc274d118866dac3b",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-001.bin",
+        "sha": "d113035339b84361bb8d9ded59651b919c51809b",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-002.bin",
+        "sha": "ee17e941d684dfd688e9a52566d565b8b2375849",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-003.bin",
+        "sha": "f7b251826d70617e9a8c2fc062a4e567566f7f9c",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-004.bin",
+        "sha": "6e50cfc696d27e0a18be800a3b5e2753ec91db44",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-005.bin",
+        "sha": "9ec799cd2b5671861f660abde47862772d61f89e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-006.bin",
+        "sha": "3b2971887e3c736bfe0023652a5d759d32c9a816",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-007.bin",
+        "sha": "b741f59d01a9e7845dd074486eb13927e2f9bd75",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-008.bin",
+        "sha": "8418c1aa4d93f4aa664534004826db230f396caa",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-009.bin",
+        "sha": "54be0317d7bf204ac3107449347ba8108d4fcfcf",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-010.bin",
+        "sha": "27a692433663db8f6f14903bd6bbedfd84c7cb79",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-011.bin",
+        "sha": "281e2c9ed808c49871bd037b3a4ed3cfff018771",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-012.bin",
+        "sha": "32f4c8442bb93f265bfb34c1686f1972ded82192",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-013.bin",
+        "sha": "a5c78f32fbc785abf00660d41a5803342b4255f4",
+        "bytes": 104188
+      }
+    ]
+  }
+}
