@@ -1,7 +1,29 @@
 const host=document.getElementById('shell-tool-diagrams');
 if(!host)throw Error('Existing Diagram Creator page is missing');
-host.innerHTML=`<h1 id="shell-tool-title-diagrams">Complex Diagram Creator</h1><p>Digital artifacts from shell-library analyses in this browser session.</p><button id="dgRead">USE CURRENT LAB RESULTS</button><a href="#data"> Open Data Extraction Lab</a><div id="dgRecords"></div><label>Diagram <select id="dgChart"><option value="bar">Metric comparison</option><option value="profile">Width-profile lines</option></select></label><label>Metric <select id="dgMetric"><option>aspect</option><option>area</option><option>boundary</option><option>width</option><option>height</option><option>holes</option></select></label><label>Units <select id="dgUnit"></select></label><label>Title <input id="dgTitle" value="Shell library visual comparison" maxlength="160"></label><button id="dgRender" disabled>GENERATE</button><button id="dgPng" disabled>DOWNLOAD PNG</button><button id="dgSvg" disabled>DOWNLOAD SVG</button><p id="dgStatus" role="status">Run a library analysis in the Lab, then use its results here. No upload required.</p><img id="dgPreview" alt="Shell library diagram" hidden>`;
-const style=document.createElement('style');style.textContent='#shell-tool-diagrams{display:block;overflow:auto}#shell-tool-diagrams[hidden]{display:none!important}#dgRecords{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#dgRecords label{border:1px solid var(--l);padding:10px;border-radius:8px}#dgPreview{width:100%;max-width:1200px;height:auto}#shell-tool-diagrams input,#shell-tool-diagrams select{max-width:100%}';document.head.append(style);
+host.innerHTML=`<aside>
+<h1 id="shell-tool-title-diagrams">DIAGRAM CREATOR</h1>
+<div class="note">COMPLEX DIAGRAM CREATOR / 04</div>
+<section><h2>04A / DATA</h2>
+<button id="dgRead" class="primary">USE CURRENT LAB RESULTS</button>
+<div id="dgRecords"></div>
+<a href="#data" class="note">OPEN DATA EXTRACTION LAB</a></section>
+<section><h2>04B / CHART</h2>
+<label>DIAGRAM<select id="dgChart"><option value="bar">Metric comparison</option><option value="profile">Width-profile lines</option></select></label>
+<label>METRIC<select id="dgMetric"><option>aspect</option><option>area</option><option>boundary</option><option>width</option><option>height</option><option>holes</option></select></label>
+<label>UNITS<select id="dgUnit"></select></label>
+<div id="dgExtra"></div></section>
+<section><h2>04C / OUTPUT</h2>
+<label>TITLE<input id="dgTitle" value="Shell library visual comparison" maxlength="160"></label>
+<button id="dgRender" class="primary" disabled>GENERATE</button>
+<div class="row" style="margin-top:8px"><button id="dgPng" disabled>DOWNLOAD PNG</button><button id="dgSvg" disabled>DOWNLOAD SVG</button></div></section>
+<p id="dgStatus" role="status">Run a library analysis in the Lab, then use its results here. No upload required.</p>
+</aside>
+<div class="work">
+<header><span>DIAGRAM / ANALYSIS WORKSPACE</span><span class="badge">SEABORN / MATPLOTLIB</span></header>
+<div class="views"><div class="card"><span class="card-title">DIAGRAM PREVIEW</span>
+<div id="dgStage"><p id="dgEmpty">GENERATE A DIAGRAM TO PREVIEW IT HERE</p><img id="dgPreview" alt="Shell library diagram" hidden></div></div></div>
+<footer><span>PNG AND SVG EXPORT</span><span>COBALT / WHITE</span></footer></div>`;
+const style=document.createElement('style');style.textContent='#shell-tool-diagrams.shell-tool-page{display:grid;grid-template-columns:310px 1fr;gap:12px;padding:12px;overflow:hidden}#shell-tool-diagrams[hidden]{display:none!important}#shell-tool-diagrams h1{font-size:17px;letter-spacing:3px;margin:0 0 8px}#shell-tool-diagrams .views{grid-template-columns:1fr}#dgRecords label{border:1px solid var(--l);padding:8px;border-radius:8px;margin:6px 0}#dgStage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:48px 16px 16px;overflow:auto}#dgPreview{max-width:100%;max-height:100%;object-fit:contain}#dgStage:has(#dgPreview:not([hidden])) #dgEmpty{display:none}#shell-tool-diagrams input[type=text],#shell-tool-diagrams input:not([type]),#shell-tool-diagrams select{width:100%;margin-top:6px;padding:8px;border:1px solid var(--l);border-radius:7px;background:white}#shell-tool-diagrams input[type=checkbox]{width:auto;margin:0 6px 0 0}@media(max-width:1000px){#shell-tool-diagrams.shell-tool-page{grid-template-columns:1fr;overflow:auto}}';document.head.append(style);
 const el=id=>document.getElementById(id);let batch=null,url='',busy=false;const blobs={};
 const unit=(job)=>el('dgChart').value==='profile'?(job.widthProfile?.[0]?.unit||'px'):['aspect','holes'].includes(el('dgMetric').value)?'dimensionless':job.metrics?.unit||'px';
 function units(){const previous=el('dgUnit').value;el('dgUnit').replaceChildren();for(const u of new Set((batch?.results||[]).map(unit)))el('dgUnit').add(new Option(u,u));if([...el('dgUnit').options].some(o=>o.value===previous))el('dgUnit').value=previous}
