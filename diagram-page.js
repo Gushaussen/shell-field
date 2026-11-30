@@ -3,16 +3,16 @@ if(!host)throw Error('Existing Diagram Creator page is missing');
 host.innerHTML=`<aside>
 <h1 id="shell-tool-title-diagrams">DIAGRAM CREATOR</h1>
 <div class="note">COMPLEX DIAGRAM CREATOR / 04</div>
-<section><h2>04A / DATA</h2>
+<section><h2>01 / DATA</h2>
 <button id="dgRead" class="primary">USE CURRENT LAB RESULTS</button>
 <div id="dgRecords"></div>
 <a href="#data" class="note">OPEN DATA EXTRACTION LAB</a></section>
-<section><h2>04B / CHART</h2>
+<section><h2>02 / CHART</h2>
 <label>DIAGRAM<select id="dgChart"><option value="bar">Metric comparison</option><option value="profile">Width-profile lines</option></select></label>
 <label>METRIC<select id="dgMetric"><option>aspect</option><option>area</option><option>boundary</option><option>width</option><option>height</option><option>holes</option></select></label>
 <label>UNITS<select id="dgUnit"></select></label>
 <div id="dgExtra"></div></section>
-<section><h2>04C / OUTPUT</h2>
+<section><h2>03 / OUTPUT</h2>
 <label>TITLE<input id="dgTitle" value="Shell library visual comparison" maxlength="160"></label>
 <button id="dgRender" class="primary" disabled>GENERATE</button>
 <div class="row" style="margin-top:8px"><button id="dgPng" disabled>DOWNLOAD PNG</button><button id="dgSvg" disabled>DOWNLOAD SVG</button></div></section>
