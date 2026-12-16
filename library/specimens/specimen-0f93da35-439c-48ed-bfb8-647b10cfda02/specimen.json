@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "specimen-0f93da35-439c-48ed-bfb8-647b10cfda02",
+  "name": "OYS003",
+  "species": "Magallana gigas",
+  "location": "Agerø South",
+  "notes": "Imported from PLY: oyster_combined.ply. ",
+  "lengthMm": 180,
+  "pointCount": 550000,
+  "createdAt": "2026-12-16T13:16:53.891Z",
+  "approximateGeometry": true,
+  "archive": {
+    "encoding": "gzip-json",
+    "sha256": "b2b8ece567e909216ef4aeee972f0f70e1909bbbbaf6fa129fa6685c1235fe28",
+    "bytes": 7399756,
+    "parts": [
+      {
+        "path": "archive-000.bin",
+        "sha": "8eff77eee8d6d63e2c266f78ad173c48e1ab2548",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-001.bin",
+        "sha": "d7439ef3644c7b00e814aa29e9b418b9a1d34dc6",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-002.bin",
+        "sha": "c1af57133d3b6361bdfd87c5ff608d7ef561589e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-003.bin",
+        "sha": "8e5175c0ccf793fab87013bc3f365d4afa13c117",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-004.bin",
+        "sha": "344709e6b966a0c3ff39bc4ce81f53bfec92d301",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-005.bin",
+        "sha": "1bb45231778cc97bc0f1c0ab5f308586005d0c77",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-006.bin",
+        "sha": "9faa6098f618412ef9044e4f476500d9172ae715",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-007.bin",
+        "sha": "620e3f9a3e9c590147c61624f65c87467c3d95c7",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-008.bin",
+        "sha": "32320eddd10d7b4c366172e0e865aa7557765aa7",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-009.bin",
+        "sha": "35e144c69b35893726d3fab2d9a551f845f05dda",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-010.bin",
+        "sha": "2a26137f9dbd47ce5e354e9bce6e5800ddedc93c",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-011.bin",
+        "sha": "5a1d64a3ca15caa4423d6b91b09726505e9c775e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-012.bin",
+        "sha": "141376dc80ae3d529e4ffa534771de1b45164f5e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-013.bin",
+        "sha": "0eb5cd4237946a9213a4e32671ff5a414b9d8fff",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-014.bin",
+        "sha": "cca5443805b626065de1d8b4ac4b5b2b54dd8347",
+        "bytes": 59724
+      }
+    ]
+  }
+}
