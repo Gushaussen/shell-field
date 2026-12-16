@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "specimen-4db7b7dc-01cc-4225-8309-cd7f6ed9d750",
+  "name": "OYS003",
+  "species": "Magallana gigas",
+  "location": "Agerø South",
+  "notes": "Imported from PLY: oyster_combined.ply. ",
+  "lengthMm": 504.311,
+  "pointCount": 550000,
+  "createdAt": "2026-12-16T13:42:11.424Z",
+  "approximateGeometry": true,
+  "archive": {
+    "encoding": "gzip-json",
+    "sha256": "610f82a2c59b9c08e8b3d68ec404fcfe70944159ad689a07f1886674c78e207b",
+    "bytes": 9793024,
+    "parts": [
+      {
+        "path": "archive-000.bin",
+        "sha": "8ccf87d31932817d6a9e9bcf39e8d51df9318d7a",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-001.bin",
+        "sha": "13cdd8ee5bbdbc6f7f485ea87a236e7430409d9d",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-002.bin",
+        "sha": "6a5f4bcfdce617a8a8ed0d82245a9ef5e7847899",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-003.bin",
+        "sha": "df997f8468653863c1eda44f5c0d984ed6dece9b",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-004.bin",
+        "sha": "263194657015419e1d7c7e0c8184d06bba533295",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-005.bin",
+        "sha": "cdbdab7c4d974b9891daced3846f25d88e71e2b5",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-006.bin",
+        "sha": "162817ad7c2c08e3bd24ed409fedd312cee3f123",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-007.bin",
+        "sha": "9cb353d006950752385050815df929df8dbcbd8e",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-008.bin",
+        "sha": "03ea2f5a51a7e9711415b573d39a17bc528239dc",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-009.bin",
+        "sha": "70e9d99178803ad11deaca811f15ce6a1ceeb177",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-010.bin",
+        "sha": "e156d45313b5f650068254345b079bdb6d6b5c48",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-011.bin",
+        "sha": "e2dbe51cdec1c2cacd621440b56bc7233d7f3a3f",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-012.bin",
+        "sha": "a133602e83cd40d24840e68804e7dee046a921af",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-013.bin",
+        "sha": "b8817ca1b9cccb315b6f8df4bfb1bc0b8cb07e77",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-014.bin",
+        "sha": "23cbcdbe14a2bba4d69eef8d9cb4e1d921b7e93c",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-015.bin",
+        "sha": "cf1fc5c20d31854d9f26d1134be312ecd82cb410",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-016.bin",
+        "sha": "1920bbda23e65c4322118905b3c5e02368228812",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-017.bin",
+        "sha": "5b78d85cf2f1d0ebbae24e109e82a6b3e286af39",
+        "bytes": 524288
+      },
+      {
+        "path": "archive-018.bin",
+        "sha": "bb07accabfefcb14fed13504ca4f37d44a9c896a",
+        "bytes": 355840
+      }
+    ]
+  }
+}
