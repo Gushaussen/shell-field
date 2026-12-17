@@ -1,4 +1,5 @@
 import './nav-build.mjs';
+import './profile-averaging-build.mjs';
 import fs from 'node:fs';
 let html=fs.readFileSync('public/index.html','utf8');
 const marker='</script></body>';
